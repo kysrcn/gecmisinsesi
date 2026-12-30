@@ -1,0 +1,277 @@
+{
+  "poem": "Saçma ey göz eşkden gönlümdeki odlara su\nKim bu denlü dutuşan odlara kılmaz çâre su",
+  "plan": {
+    "id": "fb35025c9e14ee54d1d827f4b68c9316",
+    "bpm": 84,
+    "timbre": "strings",
+    "duration_seconds": 17.85,
+    "syllable_count": 29,
+    "line_count": 2,
+    "notes": [
+      {
+        "line": 1,
+        "syllable": "saç",
+        "length": "long",
+        "start": 0.0,
+        "duration": 0.7143,
+        "midi": 70,
+        "frequency": 466.1638
+      },
+      {
+        "line": 1,
+        "syllable": "ma",
+        "length": "short",
+        "start": 0.7143,
+        "duration": 0.3571,
+        "midi": 70,
+        "frequency": 466.1638
+      },
+      {
+        "line": 1,
+        "syllable": "ey",
+        "length": "long",
+        "start": 1.0714,
+        "duration": 0.7143,
+        "midi": 74,
+        "frequency": 587.3295
+      },
+      {
+        "line": 1,
+        "syllable": "göz",
+        "length": "long",
+        "start": 1.7857,
+        "duration": 0.7143,
+        "midi": 72,
+        "frequency": 523.2511
+      },
+      {
+        "line": 1,
+        "syllable": "eşk",
+        "length": "long",
+        "start": 2.5,
+        "duration": 0.7143,
+        "midi": 70,
+        "frequency": 466.1638
+      },
+      {
+        "line": 1,
+        "syllable": "den",
+        "length": "long",
+        "start": 3.2143,
+        "duration": 0.7143,
+        "midi": 67,
+        "frequency": 391.9954
+      },
+      {
+        "line": 1,
+        "syllable": "gön",
+        "length": "long",
+        "start": 3.9286,
+        "duration": 0.7143,
+        "midi": 67,
+        "frequency": 391.9954
+      },
+      {
+        "line": 1,
+        "syllable": "lüm",
+        "length": "long",
+        "start": 4.6429,
+        "duration": 0.7143,
+        "midi": 64,
+        "frequency": 329.6276
+      },
+      {
+        "line": 1,
+        "syllable": "de",
+        "length": "short",
+        "start": 5.3571,
+        "duration": 0.3571,
+        "midi": 64,
+        "frequency": 329.6276
+      },
+      {
+        "line": 1,
+        "syllable": "ki",
+        "length": "short",
+        "start": 5.7143,
+        "duration": 0.3571,
+        "midi": 64,
+        "frequency": 329.6276
+      },
+      {
+        "line": 1,
+        "syllable": "od",
+        "length": "long",
+        "start": 6.0714,
+        "duration": 0.7143,
+        "midi": 64,
+        "frequency": 329.6276
+      },
+      {
+        "line": 1,
+        "syllable": "la",
+        "length": "short",
+        "start": 6.7857,
+        "duration": 0.3571,
+        "midi": 64,
+        "frequency": 329.6276
+      },
+      {
+        "line": 1,
+        "syllable": "ra",
+        "length": "short",
+        "start": 7.1429,
+        "duration": 0.3571,
+        "midi": 64,
+        "frequency": 329.6276
+      },
+      {
+        "line": 1,
+        "syllable": "su",
+        "length": "long",
+        "start": 7.5,
+        "duration": 0.7143,
+        "midi": 69,
+        "frequency": 440.0
+      },
+      {
+        "line": 2,
+        "syllable": "kim",
+        "length": "long",
+        "start": 8.75,
+        "duration": 0.7143,
+        "midi": 65,
+        "frequency": 349.2282
+      },
+      {
+        "line": 2,
+        "syllable": "bu",
+        "length": "short",
+        "start": 9.4643,
+        "duration": 0.3571,
+        "midi": 69,
+        "frequency": 440.0
+      },
+      {
+        "line": 2,
+        "syllable": "den",
+        "length": "long",
+        "start": 9.8214,
+        "duration": 0.7143,
+        "midi": 67,
+        "frequency": 391.9954
+      },
+      {
+        "line": 2,
+        "syllable": "lü",
+        "length": "short",
+        "start": 10.5357,
+        "duration": 0.3571,
+        "midi": 67,
+        "frequency": 391.9954
+      },
+      {
+        "line": 2,
+        "syllable": "du",
+        "length": "short",
+        "start": 10.8929,
+        "duration": 0.3571,
+        "midi": 69,
+        "frequency": 440.0
+      },
+      {
+        "line": 2,
+        "syllable": "tu",
+        "length": "short",
+        "start": 11.25,
+        "duration": 0.3571,
+        "midi": 72,
+        "frequency": 523.2511
+      },
+      {
+        "line": 2,
+        "syllable": "şan",
+        "length": "long",
+        "start": 11.6071,
+        "duration": 0.7143,
+        "midi": 70,
+        "frequency": 466.1638
+      },
+      {
+        "line": 2,
+        "syllable": "od",
+        "length": "long",
+        "start": 12.3214,
+        "duration": 0.7143,
+        "midi": 70,
+        "frequency": 466.1638
+      },
+      {
+        "line": 2,
+        "syllable": "la",
+        "length": "short",
+        "start": 13.0357,
+        "duration": 0.3571,
+        "midi": 72,
+        "frequency": 523.2511
+      },
+      {
+        "line": 2,
+        "syllable": "ra",
+        "length": "short",
+        "start": 13.3929,
+        "duration": 0.3571,
+        "midi": 74,
+        "frequency": 587.3295
+      },
+      {
+        "line": 2,
+        "syllable": "kıl",
+        "length": "long",
+        "start": 13.75,
+        "duration": 0.7143,
+        "midi": 74,
+        "frequency": 587.3295
+      },
+      {
+        "line": 2,
+        "syllable": "maz",
+        "length": "long",
+        "start": 14.4643,
+        "duration": 0.7143,
+        "midi": 74,
+        "frequency": 587.3295
+      },
+      {
+        "line": 2,
+        "syllable": "çâ",
+        "length": "long",
+        "start": 15.1786,
+        "duration": 0.7143,
+        "midi": 74,
+        "frequency": 587.3295
+      },
+      {
+        "line": 2,
+        "syllable": "re",
+        "length": "short",
+        "start": 15.8929,
+        "duration": 0.3571,
+        "midi": 74,
+        "frequency": 587.3295
+      },
+      {
+        "line": 2,
+        "syllable": "su",
+        "length": "long",
+        "start": 16.25,
+        "duration": 0.7143,
+        "midi": 62,
+        "frequency": 293.6648
+      }
+    ],
+    "method": "Kurallı, çevrimdışı enstrümantal melodi; AI veya vokal üretimi değildir.",
+    "mapping": "Her yazı hecesi bir nota: kısa hece yarım vuruş, uzun hece bir vuruş. Dize sonu uzun ve ardından nefes aralığı. Nota yönü metinden türetilen sabit tohumla seçilir.",
+    "limitations": "Hece uzunlukları yazımdan tahmin edilir; doğrulanmış aruz, makam, usul veya anlam-duygu çözümlemesi değildir. Eşit aralıklı doğal minör dizi ve sentetik sesler kullanılır."
+  }
+}

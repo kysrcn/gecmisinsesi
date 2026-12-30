@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: gecmisin-sesi
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-lock.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.16
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: PUBLIC_MODE
+        value: "1"
+      - key: MUSIC_DIR
+        value: /tmp/gecmisin-sesi
